@@ -1,0 +1,21 @@
+# Python sanal ortamı
+.venv/
+
+# Python geçici dosyaları
+__pycache__/
+*.pyc
+*.pyo
+
+# YOLO model dosyaları
+*.pt
+
+# Giriş videoları ve üretilen sonuçlar
+videos/
+outputs/
+
+# VS Code ayarları
+.vscode/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
